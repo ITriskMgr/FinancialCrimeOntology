@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use FCGO, please cite it as below."
+title: "Financial Crime Ontology (FCGO)"
+version: 0.2.3
+date-released: 2026-11-26
+license: CC-BY-4.0
+repository-code: "https://github.com/ITriskMgr/FinancialCrimeOntology"
+authors:
+  - family-names: "Léger"
+    given-names: "Marc-André"
+abstract: "An OWL 2 ontology of financial crime (money laundering and terrorist financing, fraud, sanctions evasion, bribery, corruption and tax evasion) and its AML/CFT regimes in FATF, Canadian, EU and US sources, aligned to BFO-2020 with English and French labels. All terms are proposed pending expert review."
+keywords: [ontology, OWL 2, financial crime, AML, CFT, money laundering, sanctions, BFO]
